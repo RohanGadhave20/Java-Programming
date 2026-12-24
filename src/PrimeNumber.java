@@ -35,11 +35,12 @@ public class PrimeNumber {
                System.out.println("given number is prime");
            }
            else{
-               System.out.println("the given number is not prime");
+               System.out.println("the given is not the  prime number ");
            }
 
 
         }
+        sobj.close();
 
 
 
